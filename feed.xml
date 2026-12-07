@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Audio Articles</title>
+    <link>https://eddietex.github.io/audio-articles/</link>
+    <atom:link href="https://eddietex.github.io/audio-articles/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Personal narrated articles for listening on the go.</description>
+    <language>en-us</language>
+    <itunes:author>Eddie's Audio Feed</itunes:author>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology" />
+    <itunes:image href="https://eddietex.github.io/audio-articles/cover.png" />
+    <item>
+      <title>If Your Team Is Too Busy Doing Their "Normal Job" to Experiment With AI, You're Preparing Them to Be Replaced (Geoffrey Huntley)</title>
+      <guid isPermaLink="false">ghuntley-replaced-2026-10-09</guid>
+      <link>https://ghuntley.com/replaced/</link>
+      <pubDate>Mon, 07 Dec 2026 14:40:00 GMT</pubDate>
+      <description><![CDATA[Audio narration of Geoffrey Huntley's October 9, 2026 essay on AI adoption in software engineering, interviewing, hiring managers, and people leadership. Original article: https://ghuntley.com/replaced/]]></description>
+      <itunes:author>Geoffrey Huntley</itunes:author>
+      <itunes:summary>Audio narration of Geoffrey Huntley's October 9, 2026 essay on AI adoption in software engineering, interviewing, hiring managers, and people leadership.</itunes:summary>
+      <itunes:duration>783</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <enclosure url="https://eddietex.github.io/audio-articles/episodes/2026-10-09-ghuntley-replaced.mp3" length="4698288" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
